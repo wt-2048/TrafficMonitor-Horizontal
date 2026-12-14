@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <skin>
+    <text_color>16777215,16777215,16777215,16777215,16777215,16777215,16777215,16777215,16777215</text_color>
+    <specify_each_item_color>1</specify_each_item_color>
+    <skin_author>TrafficMonitor</skin_author>
+    <font name="Microsoft YaHei" size="9" style="0"/>
+    <display_text>
+      <up>↑ </up>
+      <down>↓ </down>
+      <cpu>CPU </cpu>
+      <memory>内存 </memory>
+      <gpu>GPU </gpu>
+      <cpu_temperature>CPU温度 </cpu_temperature>
+      <gpu_temperature>GPU温度 </gpu_temperature>
+      <hdd_temperature>硬盘温度 </hdd_temperature>
+      <frame_rate>帧率 </frame_rate>
+    </display_text>
+  </skin>
+  <plugin_map>
+    <frame_rate>Fps6R2c9</frame_rate>
+  </plugin_map>
+  <layout text_height="20" no_label="0">
+    <layout_l width="940" height="34">
+      <cpu x="12" y="7" width="72" align="2" show="1"/>
+      <memory x="92" y="7" width="72" align="2" show="1"/>
+      <gpu x="172" y="7" width="72" align="2" show="1"/>
+      <up x="252" y="7" width="118" align="2" show="1"/>
+      <down x="378" y="7" width="118" align="2" show="1"/>
+      <cpu_temperature x="504" y="7" width="100" align="2" show="1"/>
+      <hdd_temperature x="612" y="7" width="96" align="2" show="1"/>
+      <gpu_temperature x="716" y="7" width="100" align="2" show="1"/>
+      <frame_rate x="824" y="7" width="104" align="2" show="1"/>
+    </layout_l>
+    <layout_s width="940" height="34">
+      <cpu x="12" y="7" width="72" align="2" show="1"/>
+      <memory x="92" y="7" width="72" align="2" show="1"/>
+      <gpu x="172" y="7" width="72" align="2" show="1"/>
+      <up x="252" y="7" width="118" align="2" show="1"/>
+      <down x="378" y="7" width="118" align="2" show="1"/>
+      <cpu_temperature x="504" y="7" width="100" align="2" show="1"/>
+      <hdd_temperature x="612" y="7" width="96" align="2" show="1"/>
+      <gpu_temperature x="716" y="7" width="100" align="2" show="1"/>
+      <frame_rate x="824" y="7" width="104" align="2" show="1"/>
+    </layout_s>
+  </layout>
+  <preview width="940" height="68">
+    <s x="0" y="0"/>
+    <l x="0" y="34"/>
+  </preview>
+</root>
